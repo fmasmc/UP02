@@ -1,0 +1,83 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\1.jpg" />
+    <None Remove="Images\10.jpg" />
+    <None Remove="Images\11.jpg" />
+    <None Remove="Images\12.jpg" />
+    <None Remove="Images\13.jpg" />
+    <None Remove="Images\14.jpg" />
+    <None Remove="Images\15.jpg" />
+    <None Remove="Images\16.jpg" />
+    <None Remove="Images\17.jpg" />
+    <None Remove="Images\18.jpg" />
+    <None Remove="Images\19.jpg" />
+    <None Remove="Images\2.jpg" />
+    <None Remove="Images\20.jpg" />
+    <None Remove="Images\3.jpg" />
+    <None Remove="Images\4.jpg" />
+    <None Remove="Images\5.jpg" />
+    <None Remove="Images\6.jpg" />
+    <None Remove="Images\7.jpg" />
+    <None Remove="Images\8.jpg" />
+    <None Remove="Images\9.jpg" />
+    <None Remove="Images\icon.ico" />
+    <None Remove="Images\icon.png" />
+    <None Remove="Images\picture.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\icon.ico" />
+    <Resource Include="Images\icon.png" />
+    <Resource Include="Images\picture.png" />
+    <None Remove="Images\2G3280.jpg" />
+    <Resource Include="Images\2G3280.jpg" />
+    <None Remove="Images\3L7RCZ.jpg" />
+    <Resource Include="Images\3L7RCZ.jpg" />
+    <None Remove="Images\3XBOTN.jpeg" />
+    <Resource Include="Images\3XBOTN.jpeg" />
+    <None Remove="Images\BPV4MM.jpg" />
+    <Resource Include="Images\BPV4MM.jpg" />
+    <None Remove="Images\F895RB.jpg" />
+    <Resource Include="Images\F895RB.jpg" />
+    <None Remove="Images\icon.jpg" />
+    <Resource Include="Images\icon.jpg" />
+    <None Remove="Images\JVL42J.jpg" />
+    <Resource Include="Images\JVL42J.jpg" />
+    <None Remove="Images\MIO8YV.jpg" />
+    <Resource Include="Images\MIO8YV.jpg" />
+    <None Remove="Images\PMEZMH.jpg" />
+    <Resource Include="Images\PMEZMH.jpg" />
+    <None Remove="Images\S72AM3.jpg" />
+    <Resource Include="Images\S72AM3.jpg" />
+    <None Remove="Images\UER2QD.jpg" />
+    <Resource Include="Images\UER2QD.jpg" />
+  </ItemGroup>
+
+</Project>
